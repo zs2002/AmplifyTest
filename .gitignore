@@ -1,0 +1,18 @@
+# AmplifyTest
+# Amplify build output
+.amplify/
+
+# Dependencies
+node_modules/
+
+# Local state and secrets (never commit)
+.secrets/
+amplify.local.json
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

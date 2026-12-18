@@ -1,0 +1,17 @@
+// AWS Amplify build settings.
+// This is a plain static site: no dependencies to install and no build step.
+// install/build are explicit no-ops (NOT empty strings): an empty value means
+// "keep whatever is stored on the app", which was `npm ci` and failed because
+// there is no package.json. output_directory is "." so the repo root is served.
+{
+  "name": "amplifytest",
+  "deploy": {
+    "install": "true",
+    "build": "true",
+    "output_directory": "."
+  },
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}
